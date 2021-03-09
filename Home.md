@@ -9,4 +9,6 @@
 
    - [01. 단말반 BRF 필터 제어 명령](https://github.com/netipark/t_lte/wiki/%5BDMC-LTE%5D-%EB%8B%A8%EB%A7%90%EB%B0%98-BRF-%ED%95%84%ED%84%B0-%EC%A0%9C%EC%96%B4-%EB%AA%85%EB%A0%B9%EC%96%B4) 
 
+   - [02. 3 hop 시험 구성 장비 IMSI값](https://github.com/netipark/t_lte/wiki/3-hop-%EC%8B%9C%ED%97%98-%EA%B5%AC%EC%84%B1-%EC%9E%A5%EB%B9%84-IMSI%EA%B0%92)
+
 
