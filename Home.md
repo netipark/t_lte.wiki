@@ -11,4 +11,7 @@
 
    - [02. 3 hop 시험 구성 장비 IMSI값](https://github.com/netipark/t_lte/wiki/3-hop-%EC%8B%9C%ED%97%98-%EA%B5%AC%EC%84%B1-%EC%9E%A5%EB%B9%84-IMSI%EA%B0%92)
 
+   - [03. 아프로텍 LTE 모듈 서브넷마스크 수정방법(dhclient.conf 파일 이용)](https://github.com/netipark/t_lte/wiki/Dhclient.conf-%EC%84%A4%EC%A0%95-%EA%B4%80%EB%A0%A8)
+
+
 
