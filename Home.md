@@ -1,9 +1,13 @@
 
 ### T-LTE 관련<br>
 
-   - [01. eNB XML 파일 튜닝값 확인](https://github.com/netipark/t_lte/wiki/eNB-%ED%8C%8C%EB%9D%BC%EB%AF%B8%ED%84%B0-%ED%8A%9C%EB%8B%9D%EA%B0%92)
+   - [01. eNB XML 파일 튜닝값 확인](https://github.com/netipark/t_lte/wiki/eNB-%ED%8C%8C%EB%9D%BC%EB%AF%B8%ED%84%B0-%ED%8A%9C%EB%8B%9D%EA%B0%92)<ㅠㄱ
 
-   - [02. 핸드오프 관련 InterFreq. 설정값 확인](https://github.com/netipark/t_lte/wiki/%ED%95%B8%EB%93%9C%EC%98%A4%ED%94%84-%EA%B4%80%EB%A0%A8-InterFreq-%EC%84%A4%EC%A0%95-%EB%B0%A9%EB%B2%95)<br>
+   - [02. 핸드오프 관련 InterFreq. 설정값 확인](https://github.com/netipark/t_lte/wiki/%ED%95%B8%EB%93%9C%EC%98%A4%ED%94%84-%EA%B4%80%EB%A0%A8-InterFreq-%EC%84%A4%EC%A0%95-%EB%B0%A9%EB%B2%95)<br/>
+
+   - [03. 기지국 NI값 계산 방법](https://github.com/netipark/t_lte/wiki/%EA%B8%B0%EC%A7%80%EA%B5%AD-NI%EA%B0%92-%EA%B3%84%EC%82%B0-%EB%B0%A9%EB%B2%95)<br/>
+
+
 
 ### DMC-LTE 관련<br>
 
