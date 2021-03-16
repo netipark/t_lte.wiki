@@ -9,10 +9,7 @@
 
    - [04. TCPdump 사용 방법](https://github.com/netipark/t_lte/wiki/EPC-%ED%8C%A8%ED%82%B7-%EC%BA%A1%EC%B3%90-%EC%8B%9C-TCPDUMP-%EC%98%B5%EC%85%98)<br/>
 
-
-
-
-
+   - [05. MAX 32ue 설정값 및 설명](https://github.com/netipark/t_lte/wiki/32ue-%EA%B0%80%EC%9E%85%EC%9E%90-%EC%8B%9C%ED%97%98-%EC%84%A4%EC%A0%95%EA%B0%92)<br/>
 
 ### DMC-LTE 관련<br>
 
