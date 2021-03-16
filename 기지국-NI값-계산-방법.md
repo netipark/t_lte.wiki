@@ -2,16 +2,18 @@
 ```
 tail -f /spico/running/logs/phy_meas.log
 ```
-
+<br/>
 
 ### 수식
 
 ```
 NI = 10*LOG10(niAccPowerAvg/niAccPowerAvgCntr) - 144.5 – hwGainAdjust
 ```
-
+<br/>
 
 hwGainAdjust는 HW마다 다른데, 대략 **13.25**로 대입
+
+<br/>
 
 ### 기준
 
@@ -19,6 +21,8 @@ hwGainAdjust는 HW마다 다른데, 대략 **13.25**로 대입
 
 - -90dBm이상이면 높음
 
-## 엑셀 파일
+<br/>
+
+### 엑셀 파일
 
 https://github.com/netipark/t_lte/files/6145441/NI.zip
