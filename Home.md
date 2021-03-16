@@ -7,6 +7,11 @@
 
    - [03. 기지국 NI값 계산 방법](https://github.com/netipark/t_lte/wiki/%EA%B8%B0%EC%A7%80%EA%B5%AD-NI%EA%B0%92-%EA%B3%84%EC%82%B0-%EB%B0%A9%EB%B2%95)<br/>
 
+   - [04. TCPdump 사용 방법](https://github.com/netipark/t_lte/wiki/EPC-%ED%8C%A8%ED%82%B7-%EC%BA%A1%EC%B3%90-%EC%8B%9C-TCPDUMP-%EC%98%B5%EC%85%98)<br/>
+
+
+
+
 
 
 ### DMC-LTE 관련<br>
