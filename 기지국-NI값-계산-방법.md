@@ -21,3 +21,4 @@ hwGainAdjust는 HW마다 다른데, 대략 **13.25**로 대입
 
 ## 엑셀 파일
 
+https://github.com/netipark/t_lte/files/6145441/NI.zip
