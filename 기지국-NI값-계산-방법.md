@@ -1,4 +1,11 @@
+### 확인 방법
+```
+tail -f /spico/running/logs/phy_meas.log
+```
+
+
 ### 수식
+
 ```
 NI = 10*LOG10(niAccPowerAvg/niAccPowerAvgCntr) - 144.5 – hwGainAdjust
 ```
