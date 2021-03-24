@@ -11,6 +11,8 @@
 
    - [05. MAX 32ue 설정값 및 설명](https://github.com/netipark/t_lte/wiki/32ue-%EA%B0%80%EC%9E%85%EC%9E%90-%EC%8B%9C%ED%97%98-%EC%84%A4%EC%A0%95%EA%B0%92)<br/>
 
+   - [06. FAPI 로그 활성화 및 확인 방법](https://github.com/netipark/t_lte/wiki/FAPI-%EB%A1%9C%EA%B7%B8-%ED%99%9C%EC%84%B1%ED%99%94-%EB%B0%A9%EB%B2%95)<br/>
+
 ### DMC-LTE 관련<br>
 
    - [01. 단말반 BRF 필터 제어 명령](https://github.com/netipark/t_lte/wiki/%5BDMC-LTE%5D-%EB%8B%A8%EB%A7%90%EB%B0%98-BRF-%ED%95%84%ED%84%B0-%EC%A0%9C%EC%96%B4-%EB%AA%85%EB%A0%B9%EC%96%B4) 
