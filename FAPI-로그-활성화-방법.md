@@ -10,7 +10,7 @@
 ```
 
 #### 2. FAPI 로그 활성화
- - 아래와 같이 설정: 0, 1, 1
+ - Proprietary_eNodeB_Data_Model.xml 파일에서 아래와 같이 설정: 0, 1, 1
 
 ```
    <!-- Allowed values 1- FILE_LOGGING 0- NETWORK_LOGGING -->
