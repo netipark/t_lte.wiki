@@ -25,4 +25,8 @@
 
 #### 3. eNodeB에서 FAPI 로그 수집 PC로 Ping이 가는지 확인
 
+#### 4. eNodeB 리부팅
+
+#### 5. FAPI 로그 분석 라이브러리가 설치된 wirewhark를 실행하여 FAPI 로그가 수신되는 지 확인
+
 <br/>
