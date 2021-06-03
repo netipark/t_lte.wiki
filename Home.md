@@ -20,6 +20,8 @@
    - [08. ANR 기능을 통해 획득한 NeighborList 기지국 정보 예시](https://github.com/netipark/t_lte/wiki/ANR%EC%9D%84-%EC%9D%B4%EC%9A%A9%ED%95%9C-neighbor-%EC%A0%95%EB%B3%B4-%ED%9A%8D%EB%93%9D%EA%B0%92)<br/>
 
 
+   - [09. EPC 장비 OS 상 Traffic offload 옵션 이슈](https://github.com/netipark/t_lte/wiki/EPC-%EC%9E%A5%EB%B9%84-OS-%EC%83%81-Traffic-offload-%EC%98%B5%EC%85%98-%EC%9D%B4%EC%8A%88)<br/>
+
 
 
 
