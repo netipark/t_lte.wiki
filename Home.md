@@ -22,6 +22,9 @@
 
    - [09. EPC 장비 OS 상 Traffic offload 옵션 이슈](https://github.com/netipark/t_lte/wiki/EPC-%EC%9E%A5%EB%B9%84-OS-%EC%83%81-Traffic-offload-%EC%98%B5%EC%85%98-%EC%9D%B4%EC%8A%88)<br/>
 
+   - [10. 아프로텍 LTE 모듈 Spec. 문서](https://github.com/netipark/t_lte/files/6635811/ATM-L730_TDD_Modem.pdf)<br/>
+
+
 
 
 
